@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kapil Khokhar — student developer exploring Python, artificial intelligence, and cybersecurity.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Kapil Khokhar | Developer Portfolio</title>
+  <style>
+    :root { color-scheme: dark; --bg:#0b1020; --panel:#121a2e; --text:#edf2ff; --muted:#a7b2ca; --accent:#8b9cff; --line:#26324b; }
+    * { box-sizing:border-box; }
+    body { margin:0; min-height:100vh; font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; background:radial-gradient(ellipse at 15% 0%,#1b2850 0,transparent 42%),var(--bg); color:var(--text); line-height:1.65; }
+    .wrap { width:min(920px,calc(100% - 36px)); margin:0 auto; padding:72px 0; }
+    .eyebrow { color:var(--accent); font-size:.82rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; }
+    h1 { margin:.35rem 0 1rem; font-size:clamp(2.5rem,8vw,5rem); line-height:1.05; letter-spacing:-.055em; }
+    .intro { max-width:650px; color:var(--muted); font-size:1.12rem; }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin:28px 0 54px; }
+    a { color:inherit; }
+    .button { display:inline-block; padding:11px 17px; border:1px solid var(--line); border-radius:12px; text-decoration:none; font-weight:650; }
+    .primary { background:var(--accent); color:#0b1020; border-color:var(--accent); }
+    section { margin-top:42px; }
+    h2 { font-size:1.25rem; margin-bottom:16px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+    .card { padding:20px; border:1px solid var(--line); border-radius:16px; background:rgba(18,26,46,.82); }
+    .card p { color:var(--muted); margin-bottom:0; }
+    .tags { display:flex; flex-wrap:wrap; gap:9px; }
+    .tag { border:1px solid var(--line); color:var(--muted); border-radius:999px; padding:6px 12px; font-size:.9rem; }
+    footer { margin-top:64px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; }
+    @media (max-width:600px) { .wrap { padding:48px 0; } }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">Student Developer · Learning in public</div>
+      <h1>Hi, I'm Kapil.</h1>
+      <p class="intro">I'm exploring how software works and building practical projects while learning Python, artificial intelligence, and cybersecurity. I believe in learning by doing—one experiment and one improvement at a time.</p>
+      <nav class="actions" aria-label="Main links">
+        <a class="button primary" href="https://github.com/kapil7820042">View GitHub</a>
+        <a class="button" href="https://github.com/kapil7820042/AI-AGENT">Explore AI Agent</a>
+      </nav>
+    </header>
+
+    <section aria-labelledby="focus">
+      <h2 id="focus">Current focus</h2>
+      <div class="grid">
+        <article class="card"><h3>Python</h3><p>Learning programming fundamentals, clean code, and useful automation.</p></article>
+        <article class="card"><h3>Artificial Intelligence</h3><p>Exploring APIs, tool calling, and beginner-friendly AI agent projects.</p></article>
+        <article class="card"><h3>Cybersecurity</h3><p>Building a foundation in security concepts and responsible practice.</p></article>
+      </div>
+    </section>
+
+    <section aria-labelledby="stack">
+      <h2 id="stack">Technologies I'm exploring</h2>
+      <div class="tags"><span class="tag">Python</span><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Git &amp; GitHub</span><span class="tag">OpenAI API</span></div>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects">Selected project</h2>
+      <article class="card">
+        <h3><a href="https://github.com/kapil7820042/AI-AGENT">AI Agent — Python Tool-Calling Demo ↗</a></h3>
+        <p>A small educational project demonstrating an AI assistant that can call a limited set of Python tools.</p>
+      </article>
+    </section>
+
+    <footer>Built with HTML and CSS · <a href="https://github.com/kapil7820042">GitHub: @kapil7820042</a></footer>
+  </main>
+</body>
+</html>
